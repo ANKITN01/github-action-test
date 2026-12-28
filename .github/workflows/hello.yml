@@ -1,5 +1,5 @@
 ##Workflow
-name: HELLO
+name: CICD PIPELINE
 
 
 ##On tell when workflow should run
@@ -8,9 +8,28 @@ on:
 
 ####JOBS
 jobs:
-  say-hello:
+  code:
     runs-on: ubuntu-22.04
-    steps: 
-      - name: Say hello to everyone
-        run: echo "Hello guys"
+    steps:
+      - name: Clone the code
+        run: echo "clone the code"
+  
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Build the code
+        run: echo "Build the code"
+
+  test:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: test the code
+        run: echo "Test the code"
+
+  deploy:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: deploy the code
+        run: echo "DEPLOY"
+    
 
