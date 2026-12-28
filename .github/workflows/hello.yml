@@ -1,0 +1,16 @@
+##Workflow
+name: HELLO
+
+
+##On tell when workflow should run
+on:
+  workflow_dispatch: 
+
+####JOBS
+jobs:
+  say-hello:
+    runs-on: ubuntu-22.04
+    steps: 
+      - name: Say hello to everyone
+        run: echo "Hello guys"
+
